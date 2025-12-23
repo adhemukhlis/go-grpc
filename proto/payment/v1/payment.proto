@@ -1,0 +1,23 @@
+syntax = "proto3";
+
+package payment.v1;
+
+option go_package = "go-grpc/gen/go/proto/payment/v1;paymentv1";
+
+service PaymentService {
+  rpc Charge(ChargeRequest) returns (ChargeResponse);
+}
+
+message ChargeRequest {
+  double unit_price = 1;
+  uint32 quantity = 2;
+}
+
+message ChargeResponse {
+  string id = 1;
+  string status = 2;
+  int64 timestamp = 3;
+  uint32 quantity = 4;
+  double unit_price = 5;
+  double total = 6;
+}
