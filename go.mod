@@ -3,7 +3,7 @@ module go-grpc
 go 1.25.3
 
 require (
-	github.com/gofiber/fiber/v2 v2.52.10
+	github.com/gofiber/fiber/v2 v2.52.11
 	github.com/joho/godotenv v1.5.1
 	golang.org/x/sync v0.19.0
 	google.golang.org/grpc v1.77.0
